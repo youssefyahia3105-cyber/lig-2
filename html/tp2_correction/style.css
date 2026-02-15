@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: url("./images/bg.jpg") center/cover fixed no-repeat;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+}
+main{
+    max-width: 80vw;
+    min-width: 100vh;
+}
+/*-----------------------------------header----------------------------------------*/
+header{
+    text-align: center;
+    padding: 4rem 0 2rem 0;
+}
+h1{
+    font-size: 2.8rem;
+    color: aliceblue;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    text-transform: uppercase;
+}
+/*-----------------------------------intro----------------------------------------*/
+.section_intro{
+    display: fkex;
+    flex-direction: column;
+    background: #fff;
+}
+#intro_img{
+    height:420px;
+    width: auto;
+    background: url(images/pic02.jpg) center/cover no-repeat;
+}
+h2{
+    font-size: 1.5rem;
+    color:#111;
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

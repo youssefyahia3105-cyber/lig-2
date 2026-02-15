@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.fond {
+    background-image: url("images/bg.jpg");
+    background-size: cover;        /* L’image couvre toute la page */
+    background-repeat: no-repeat;  /* Empêche la répétition */
+    background-position: center;   /* Centre l’image */
+    height: 100vh;                 /* Prend toute la hauteur de l’écran */
+}
+.bloc1{
+    height: 200px;
+    width: 1177px;
+}
+.titre1{
+    text-align: center;
+    font-size: 50px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.bloc2{
+    height: 443px;
+    width: 1177px;
+}
+.bloc3{
+    height: 200px;
+    width: 1177px;
+    background-color: #ffffff;
+}
+.titre2{
+    text-align: center;
+    font-size: 22px;
+    color: #000000;
+    font-weight: bold;
+}

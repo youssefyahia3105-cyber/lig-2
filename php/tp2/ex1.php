@@ -7,7 +7,7 @@
 </head>
 <body>
     <?php
-        $panier["pomme","Banane","Cerise"];
+        $panier=["pomme","Banane","Cerise"];
         array_push($panier, "orange");
         print_r($panier);
         array_unshift($panier, "fraise");
